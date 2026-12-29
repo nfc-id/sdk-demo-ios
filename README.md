@@ -271,7 +271,7 @@ var body: some View {
 |---|---|---|
 | `defaultCountry` | `String` | Default country as a three-letter code, for example `"URY"` |
 | `mainColor` | `Color` | Main color of the SDK's interface |
-| `helpMessageTime` | `Double` | Time before the help message appears |
+| `helpMessageTime` | `Double` | Time, in seconds, before the help message appears |
 | `timeMessageTitle` | `String?` | Title of the help message |
 | `timeMessageCloseButtonText` | `String?` | Text of the button that closes the help message |
 | `contactButtonText` | `String?` | Text of the contact button |
@@ -280,7 +280,7 @@ var body: some View {
 For example, to open a WhatsApp chat from the contact button:
 
 ```swift
-config.helpMessageTime = 500
+config.helpMessageTime = 500 // seconds
 config.timeMessageTitle = "Need Help?"
 config.timeMessageCloseButtonText = "No, thanks"
 config.contactButtonText = "Call us"
