@@ -6,7 +6,7 @@
 	<dict>
 		<key>Assets.car</key>
 		<data>
-		O+gHkdgPAgvnxe6z6QriKCTgGEs=
+		ZMiBmx5uPHjZr4FbaKoviPW03bo=
 		</data>
 		<key>BetaConfig.xcconfig</key>
 		<data>
@@ -22,7 +22,7 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		9oIxq9wUzlc51LQSrnbhBii+bZY=
+		CIGae639jGUjr5ApN8fxnyh0Zyo=
 		</data>
 		<key>InfoMtls</key>
 		<data>
@@ -38,11 +38,11 @@
 		</data>
 		<key>Modules/sdk.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<data>
-		j6u+ZcYQ/n/YO7DmcHqAwJWRpRs=
+		PA25UB3AKmPtM4MkcAsDh+ToRGw=
 		</data>
 		<key>Modules/sdk.swiftmodule/arm64-apple-ios.swiftmodule</key>
 		<data>
-		hdwuvp+tEvYE42pOTSdqcE9r+8s=
+		3v7rgktBWW6q+v994J3ZoA6HtIw=
 		</data>
 		<key>Poppins-Black.ttf</key>
 		<data>
@@ -149,7 +149,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			y3jKygJBQCcyGVqtWqxEK84G4uJBw9MltDUckHzoxZY=
+			xZVK4ZHkgyC0zJh76MhMK+PRauMwGpu1IupdlMvoPFk=
 			</data>
 		</dict>
 		<key>BetaConfig.xcconfig</key>
@@ -198,14 +198,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			pdcnpNH4xzVFq8ipU9uXUVm8vOAcbVGjzbKV9xllDXM=
+			HSuwhObNm9WiKv1M/rA8VH12ksQWa5JsMYeI0hjDSH0=
 			</data>
 		</dict>
 		<key>Modules/sdk.swiftmodule/arm64-apple-ios.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			T/1tsNDRgkazRbeDjprixj8yLP89ZEN3NTNkWTXIjR0=
+			NIFj7PTAkD7O9dc3EHHfNClDuOMeXKzQtLyrhrDVkRQ=
 			</data>
 		</dict>
 		<key>Poppins-Black.ttf</key>
