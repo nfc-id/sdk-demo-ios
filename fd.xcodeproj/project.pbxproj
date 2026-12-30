@@ -68,7 +68,7 @@
 /* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedGroupBuildPhaseMembershipExceptionSet section */
-		D3D5F32430E44C5300BF8664 /* Exceptions for "fd" folder in "Embed Frameworks" phase from "fd" target */ = {
+		D3D5F32E30E5343D00BF8664 /* Exceptions for "fd" folder in "Embed Frameworks" phase from "fd" target */ = {
 			isa = PBXFileSystemSynchronizedGroupBuildPhaseMembershipExceptionSet;
 			attributesByRelativePath = {
 				Frameworks/sdk.xcframework = (CodeSignOnCopy, RemoveHeadersOnCopy, );
@@ -85,7 +85,7 @@
 			isa = PBXFileSystemSynchronizedRootGroup;
 			exceptions = (
 				D3BAAA012D5545CF00E8C89A /* Exceptions for "fd" folder in "fd" target */,
-				D3D5F32430E44C5300BF8664 /* Exceptions for "fd" folder in "Embed Frameworks" phase from "fd" target */,
+				D3D5F32E30E5343D00BF8664 /* Exceptions for "fd" folder in "Embed Frameworks" phase from "fd" target */,
 			);
 			path = fd;
 			sourceTree = "<group>";

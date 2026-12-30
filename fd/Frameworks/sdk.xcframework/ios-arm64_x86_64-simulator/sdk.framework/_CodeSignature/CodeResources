@@ -8,14 +8,6 @@
 		<data>
 		DUGDBQyBZxvaHCcmwWrzxEzwUwU=
 		</data>
-		<key>BetaConfig.xcconfig</key>
-		<data>
-		4ZZXLkvaMSA544O7j1P47V8H3C8=
-		</data>
-		<key>Config.xcconfig</key>
-		<data>
-		1kbl5C3GR4xbderjVBItTtToPBE=
-		</data>
 		<key>Headers/sdk.h</key>
 		<data>
 		PPeBLaLEo5B6vTK9OUi9LRGD5RQ=
@@ -23,10 +15,6 @@
 		<key>Info.plist</key>
 		<data>
 		PM5KepSUuDN/KAWOEShh/x+0de0=
-		</data>
-		<key>InfoMtls</key>
-		<data>
-		7dTFvAlPgBOJ0ru8PnIjyGWRsfQ=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -164,32 +152,11 @@
 			8ARu54pGo1HPtLRGEDPHTGtpvX/IYSw6LDk0ZndYDXI=
 			</data>
 		</dict>
-		<key>BetaConfig.xcconfig</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			g6XMY0dnbpbeHOy+nR4HL8Y5TlqbcPfqG86+P0c+mKY=
-			</data>
-		</dict>
-		<key>Config.xcconfig</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			OUcxme/9Aj8ATFZfT6Qi7VD5iPTuGmDM+VmrL8giPnM=
-			</data>
-		</dict>
 		<key>Headers/sdk.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
 			MwNt1Wn0nDOGQ7NzPhdIPazGfYycATiPUBxQMcV5N7o=
-			</data>
-		</dict>
-		<key>InfoMtls</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			vREHzLzD9dySwVrbYZrWSHa2OUYSy7tVZsEpKUdp7lU=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
