@@ -6,15 +6,7 @@
 	<dict>
 		<key>Assets.car</key>
 		<data>
-		RSOmR0AFvxU2wLsjQEa3foD/fDg=
-		</data>
-		<key>BetaConfig.xcconfig</key>
-		<data>
-		4ZZXLkvaMSA544O7j1P47V8H3C8=
-		</data>
-		<key>Config.xcconfig</key>
-		<data>
-		1kbl5C3GR4xbderjVBItTtToPBE=
+		DUGDBQyBZxvaHCcmwWrzxEzwUwU=
 		</data>
 		<key>Headers/sdk.h</key>
 		<data>
@@ -22,11 +14,7 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		jYgjugb8ciQBloTfIkBfholcJVU=
-		</data>
-		<key>InfoMtls</key>
-		<data>
-		7dTFvAlPgBOJ0ru8PnIjyGWRsfQ=
+		PM5KepSUuDN/KAWOEShh/x+0de0=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -38,11 +26,11 @@
 		</data>
 		<key>Modules/sdk.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		Yw2Hreu+Jap4Tqt59E1l8+ry8C8=
+		EI8zqq83uNx8nCTYH3X7+8FWiIw=
 		</data>
 		<key>Modules/sdk.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		5k4fRJ3V5CGnK22T8gtpr0HfUJk=
+		wSQbDmJ3wqbMYPpVPOhB8HmpNoM=
 		</data>
 		<key>Modules/sdk.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
@@ -50,11 +38,11 @@
 		</data>
 		<key>Modules/sdk.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		CiroRgRwIfufVswYVeTTsHcxevY=
+		EiRsqeu6a1MusHwtHWBfLRTEEsw=
 		</data>
 		<key>Modules/sdk.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		w1jyEnqLHZY9ws3AMOBTweWbz8Q=
+		3cfqYNsl88NFRUFbdJ4bcd6wH3w=
 		</data>
 		<key>Poppins-Black.ttf</key>
 		<data>
@@ -161,21 +149,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			Dm1qyHpTi4uv7Bs4gx/39dnsVWT/oRounkN8w2EWcMw=
-			</data>
-		</dict>
-		<key>BetaConfig.xcconfig</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			g6XMY0dnbpbeHOy+nR4HL8Y5TlqbcPfqG86+P0c+mKY=
-			</data>
-		</dict>
-		<key>Config.xcconfig</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			OUcxme/9Aj8ATFZfT6Qi7VD5iPTuGmDM+VmrL8giPnM=
+			8ARu54pGo1HPtLRGEDPHTGtpvX/IYSw6LDk0ZndYDXI=
 			</data>
 		</dict>
 		<key>Headers/sdk.h</key>
@@ -183,13 +157,6 @@
 			<key>hash2</key>
 			<data>
 			MwNt1Wn0nDOGQ7NzPhdIPazGfYycATiPUBxQMcV5N7o=
-			</data>
-		</dict>
-		<key>InfoMtls</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			vREHzLzD9dySwVrbYZrWSHa2OUYSy7tVZsEpKUdp7lU=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
@@ -210,14 +177,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			Y83EuB1DyQNhIbTmik9rH3rg47ji/cIL4cV1y7mWohU=
+			adK0+f0LO+fRp5lv/M6Q7/DFcsqNCHRKNC6t431g0zI=
 			</data>
 		</dict>
 		<key>Modules/sdk.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			9dXgxs0I2Qi8NdSKX+gNlyIrNKiOxbHYGEYubNz32ME=
+			Yh6IsAcRePR/Q7/DFvur1b3LLOPXQ3igKqnzPLmeQ50=
 			</data>
 		</dict>
 		<key>Modules/sdk.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
@@ -231,14 +198,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			l+TQ4V8uXzBu94jDQgd3vPuL6Khy0h7BBZ4X3ypgmHQ=
+			Drvvxhebtlc/avVBSVgYVDGvGzH2Fdtk4/PDGlYt/JI=
 			</data>
 		</dict>
 		<key>Modules/sdk.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			WrE7grUjOeaSxacPjYur47wB3N7VS14LgZMAmAK+L2c=
+			/bqCwx30CaC+0DE3liOq2DeE1VDigQxVvxf6+EnVvAw=
 			</data>
 		</dict>
 		<key>Poppins-Black.ttf</key>

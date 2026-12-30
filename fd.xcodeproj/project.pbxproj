@@ -68,7 +68,7 @@
 /* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedGroupBuildPhaseMembershipExceptionSet section */
-		D36853E52EFEE07400F50506 /* Exceptions for "fd" folder in "Embed Frameworks" phase from "fd" target */ = {
+		D3D5F32E30E5343D00BF8664 /* Exceptions for "fd" folder in "Embed Frameworks" phase from "fd" target */ = {
 			isa = PBXFileSystemSynchronizedGroupBuildPhaseMembershipExceptionSet;
 			attributesByRelativePath = {
 				Frameworks/sdk.xcframework = (CodeSignOnCopy, RemoveHeadersOnCopy, );
@@ -85,7 +85,7 @@
 			isa = PBXFileSystemSynchronizedRootGroup;
 			exceptions = (
 				D3BAAA012D5545CF00E8C89A /* Exceptions for "fd" folder in "fd" target */,
-				D36853E52EFEE07400F50506 /* Exceptions for "fd" folder in "Embed Frameworks" phase from "fd" target */,
+				D3D5F32E30E5343D00BF8664 /* Exceptions for "fd" folder in "Embed Frameworks" phase from "fd" target */,
 			);
 			path = fd;
 			sourceTree = "<group>";
@@ -491,7 +491,7 @@
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_ASSET_PATHS = "\"fd/Preview Content\"";
-				DEVELOPMENT_TEAM = T98LBCJGRB;
+				DEVELOPMENT_TEAM = 2X2NKP52U9;
 				ENABLE_PREVIEWS = YES;
 				FRAMEWORK_SEARCH_PATHS = (
 					"$(inherited)",
@@ -513,7 +513,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = cl.clever.fd;
+				PRODUCT_BUNDLE_IDENTIFIER = cl.clever.fd.b;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				PROVISIONING_PROFILE_SPECIFIER = "";
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
@@ -536,7 +536,7 @@
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_ASSET_PATHS = "\"fd/Preview Content\"";
-				DEVELOPMENT_TEAM = T98LBCJGRB;
+				DEVELOPMENT_TEAM = 2X2NKP52U9;
 				ENABLE_PREVIEWS = YES;
 				FRAMEWORK_SEARCH_PATHS = (
 					"$(inherited)",
@@ -558,7 +558,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = cl.clever.fd;
+				PRODUCT_BUNDLE_IDENTIFIER = cl.clever.fd.b;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				PROVISIONING_PROFILE_SPECIFIER = "";
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";

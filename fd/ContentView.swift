@@ -15,7 +15,6 @@ struct ContentView: View {
     @State private var path: [Int] = []
    
     var body: some View {
-        NavigationStack (path: $path) {
             VStack {
 
                 Text("SDK Demo")
@@ -32,11 +31,14 @@ struct ContentView: View {
                 
             }
             .padding()
-            .navigationDestination(for: Int.self) { value in
-                AmparoWrapper(step: value, path: $path)
+            .fullScreenCover(
+                isPresented: Binding(
+                    get: { !path.isEmpty },
+                    set: { if !$0 { path = [] } }
+                )
+            ) {
+                AmparoWrapper(step: 1, path: $path)
             }
-        }
-        
     }
     
 }

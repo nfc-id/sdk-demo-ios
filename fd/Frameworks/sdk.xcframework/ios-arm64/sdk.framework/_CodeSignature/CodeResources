@@ -6,15 +6,7 @@
 	<dict>
 		<key>Assets.car</key>
 		<data>
-		O+gHkdgPAgvnxe6z6QriKCTgGEs=
-		</data>
-		<key>BetaConfig.xcconfig</key>
-		<data>
-		4ZZXLkvaMSA544O7j1P47V8H3C8=
-		</data>
-		<key>Config.xcconfig</key>
-		<data>
-		1kbl5C3GR4xbderjVBItTtToPBE=
+		ZMiBmx5uPHjZr4FbaKoviPW03bo=
 		</data>
 		<key>Headers/sdk.h</key>
 		<data>
@@ -22,11 +14,7 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		9oIxq9wUzlc51LQSrnbhBii+bZY=
-		</data>
-		<key>InfoMtls</key>
-		<data>
-		7dTFvAlPgBOJ0ru8PnIjyGWRsfQ=
+		CIGae639jGUjr5ApN8fxnyh0Zyo=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -38,11 +26,11 @@
 		</data>
 		<key>Modules/sdk.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<data>
-		j6u+ZcYQ/n/YO7DmcHqAwJWRpRs=
+		PA25UB3AKmPtM4MkcAsDh+ToRGw=
 		</data>
 		<key>Modules/sdk.swiftmodule/arm64-apple-ios.swiftmodule</key>
 		<data>
-		hdwuvp+tEvYE42pOTSdqcE9r+8s=
+		3v7rgktBWW6q+v994J3ZoA6HtIw=
 		</data>
 		<key>Poppins-Black.ttf</key>
 		<data>
@@ -149,21 +137,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			y3jKygJBQCcyGVqtWqxEK84G4uJBw9MltDUckHzoxZY=
-			</data>
-		</dict>
-		<key>BetaConfig.xcconfig</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			g6XMY0dnbpbeHOy+nR4HL8Y5TlqbcPfqG86+P0c+mKY=
-			</data>
-		</dict>
-		<key>Config.xcconfig</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			OUcxme/9Aj8ATFZfT6Qi7VD5iPTuGmDM+VmrL8giPnM=
+			xZVK4ZHkgyC0zJh76MhMK+PRauMwGpu1IupdlMvoPFk=
 			</data>
 		</dict>
 		<key>Headers/sdk.h</key>
@@ -171,13 +145,6 @@
 			<key>hash2</key>
 			<data>
 			MwNt1Wn0nDOGQ7NzPhdIPazGfYycATiPUBxQMcV5N7o=
-			</data>
-		</dict>
-		<key>InfoMtls</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			vREHzLzD9dySwVrbYZrWSHa2OUYSy7tVZsEpKUdp7lU=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
@@ -198,14 +165,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			pdcnpNH4xzVFq8ipU9uXUVm8vOAcbVGjzbKV9xllDXM=
+			HSuwhObNm9WiKv1M/rA8VH12ksQWa5JsMYeI0hjDSH0=
 			</data>
 		</dict>
 		<key>Modules/sdk.swiftmodule/arm64-apple-ios.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			T/1tsNDRgkazRbeDjprixj8yLP89ZEN3NTNkWTXIjR0=
+			NIFj7PTAkD7O9dc3EHHfNClDuOMeXKzQtLyrhrDVkRQ=
 			</data>
 		</dict>
 		<key>Poppins-Black.ttf</key>
